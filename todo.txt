@@ -1,5 +1,5 @@
-1. Einkaufen gehen
-2. Hausübung erledigen
-3. Zimmer aufräumen
-4. Für die Prüfung lernen
-5. Sport machen
+1. Einkaufen gehen - Priorität: hoch
+2. Hausübung erledigen - Priorität: hoch
+3. Zimmer aufräumen - Priorität: mittel
+4. Für die Prüfung lernen - Priorität: hoch
+5. Sport machen - Priorität: niedrig
