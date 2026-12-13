@@ -4,4 +4,3 @@
 4. Für die Prüfung lernen - Priorität: hoch
 5. Sport machen - Priorität: niedrig
 6. Git üben - Priorität: mittel
-6. Diese Aufgabe ist ein Fehler!
